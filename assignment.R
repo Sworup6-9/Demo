@@ -1,0 +1,25 @@
+library("readr")
+df<-read_csv("6. retail_data.csv")
+print(df)
+
+
+dim(df)
+colSums(is.na(df))
+sum(is.na(df))
+colnames(df)
+str(df)
+print(df$Age)
+mean(df$Age)
+mean(na.omit(df$Age))
+sum(is.na(df$Age))
+head(df$Customer_Segment, 9)
+tail(df$Customer_Segment, 5)
+ncol(df)
+df$double_age <-df$Age *2
+View(df)
+hist(df$Age)
+#hist(df$Name)
+plot(df$double_age, df$Age)
+
+library("moments")
+write_csv(df, "C:/Users/LENOVO/OneDrive/Desktop/demo.csv", col_names= TRUE)
